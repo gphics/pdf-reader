@@ -1,22 +1,19 @@
 "use client"
 import { useState } from "react";
-import { Document, Page, pdfjs } from "react-pdf";
+import { Document, pdfjs } from "react-pdf";
 import "react-pdf/dist/Page/TextLayer.css";
 import FileInputComponent from "./FileInputComponent";
 import PageComponent from "./PageComponent";
-import MultiplePagesComponent from "./MultiplePageComponents";
-
+import 'react-pdf/dist/Page/AnnotationLayer.css';
 pdfjs.GlobalWorkerOptions.workerSrc = new URL(
   "pdfjs-dist/build/pdf.worker.min.mjs",
   import.meta.url
 ).toString();
-
+// import 'react-pdf/dist/esm/Page/AnnotationLayer.css';
 function PdfDisplayComponent() {
   const [fileDeatils, setFileDetails] = useState(null)
   const [numPages, setNumPages] = useState(0)
   const [currentPageNumber, setCurrentPageNumber] = useState(1)
-  // single || multiple
-  const [displayType, setDisplayType] = useState("single")
   function documentSetter({ numPages }) {
     setNumPages(numPages)
   }
@@ -30,6 +27,7 @@ function PdfDisplayComponent() {
     }
     setCurrentPageNumber(currentValue)
   }
+
   const prevHandler = () => {
     setCurrentPageNumber(prev => prev !== 1 ? prev - 1 : 1)
   }
@@ -47,37 +45,31 @@ function PdfDisplayComponent() {
       {/* pdf page control */}
       {fileDeatils &&
         <section className="pdf-controls">
-          {/* <h3 className="pdf-title"> {fileDeatils?.name} </h3> */}
-          {/* setting display type */}
-          <section className="display-type">
-            <select onChange={(e) => setDisplayType(e.target.value)} value={displayType} name="display-type" id="display-type">
-              <option value="single">Single</option>
-              <option value="multiple">Multiple</option>
-            </select>
-          </section>
-
           {/* page number control */}
-          {displayType === "single" ?
-            <div className="btn-holder">
-              <button onClick={prevHandler} type="button">Previous</button>
-              <p>
-                <input onChange={pageInputHandler} value={currentPageNumber} type="number" />
-                <span> of {numPages}</span>
-              </p>
-              <button onClick={nextHandler} type="button">Next</button>
-            </div>
-            : <></>}
+
+          <div className="btn-holder">
+            <button onClick={prevHandler} type="button">Previous</button>
+            <p>
+              <input onChange={pageInputHandler} value={currentPageNumber} type="number" />
+              <span> of {numPages}</span>
+            </p>
+            <button onClick={nextHandler} type="button">Next</button>
+          </div>
+
         </section>
       }
 
       {/* Displaying the document */}
       {fileDeatils &&
         <section className="pdf-display">
-          <Document file={fileDeatils.url} renderMode="canvas" onLoadSuccess={documentSetter}>
+          <Document onItemClick={(e) => {
+            const { pageNumber } = e
+            setCurrentPageNumber(pageNumber)
+          }} file={fileDeatils.url} renderMode="canvas" onLoadSuccess={documentSetter}>
 
-            {displayType === "single" ?
-              <PageComponent pageNumber={currentPageNumber} />
-              : <MultiplePagesComponent pageNumber={numPages} />}
+
+            <PageComponent pageNumber={currentPageNumber} />
+
           </Document>
         </section>
       }

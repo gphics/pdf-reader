@@ -58,7 +58,7 @@ main {
   justify-content: center;
   align-items: center;
   width: 100vw;
-  height: max-content;
+  height: 50px;
   margin-bottom: 5px;
   padding: 5px 0;
   display: flex;
@@ -103,7 +103,7 @@ select {
 .pdf-display {
   background-color: #2e8b57;
   position: relative;
-  top: 105px;
+  top: 55px;
 }
 
 .page-num-footer {

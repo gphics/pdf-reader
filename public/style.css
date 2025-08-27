@@ -64,7 +64,7 @@ main {
     margin-bottom: 5px;
     position: fixed;
     width: 100vw;
-    height: max-content;
+    height: 50px;
     top: 0;
     left: 0;
     z-index: 9999;
@@ -107,7 +107,7 @@ select {
 
 .pdf-display{
     position: relative;
-    top:105px;
+    top:55px;
     background-color: seagreen;
 }
 

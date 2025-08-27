@@ -155,9 +155,9 @@ function PageComponent(param) {
         className: "each-page",
         loading: "loading ...",
         pageNumber: pageNumber,
-        renderAnnotationLayer: false,
+        renderAnnotationLayer: true,
         onLoadSuccess: allPages ? loadSuccessHandler : ()=>{},
-        renderTextLayer: false,
+        renderTextLayer: true,
         width: pageWidth
     }, pageNumber, false, {
         fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PageComponent.jsx",
@@ -263,7 +263,9 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
+;
 __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$pdfjs$2d$dist$2f$build$2f$pdf$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__pdfjs$3e$__["pdfjs"].GlobalWorkerOptions.workerSrc = new __turbopack_context__.U(__turbopack_context__.r("[project]/Desktop/Projects/pdf-reader/node_modules/pdfjs-dist/build/pdf.worker.min.mjs (static in ecmascript)")).toString();
+// import 'react-pdf/dist/esm/Page/AnnotationLayer.css';
 function PdfDisplayComponent() {
     _s();
     const [fileDeatils, setFileDetails] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
@@ -297,7 +299,7 @@ function PdfDisplayComponent() {
                 setFileDetails: setFileDetails
             }, void 0, false, {
                 fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                lineNumber: 43,
+                lineNumber: 44,
                 columnNumber: 9
             }, this),
             fileDeatils && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -316,7 +318,7 @@ function PdfDisplayComponent() {
                                     children: "Single"
                                 }, void 0, false, {
                                     fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                                    lineNumber: 54,
+                                    lineNumber: 55,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -324,18 +326,18 @@ function PdfDisplayComponent() {
                                     children: "Multiple"
                                 }, void 0, false, {
                                     fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                                    lineNumber: 55,
+                                    lineNumber: 56,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                            lineNumber: 53,
+                            lineNumber: 54,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                        lineNumber: 52,
+                        lineNumber: 53,
                         columnNumber: 11
                     }, this),
                     displayType === "single" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -347,7 +349,7 @@ function PdfDisplayComponent() {
                                 children: "Previous"
                             }, void 0, false, {
                                 fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                                lineNumber: 62,
+                                lineNumber: 63,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -358,7 +360,7 @@ function PdfDisplayComponent() {
                                         type: "number"
                                     }, void 0, false, {
                                         fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                                        lineNumber: 64,
+                                        lineNumber: 65,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -368,13 +370,13 @@ function PdfDisplayComponent() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                                        lineNumber: 65,
+                                        lineNumber: 66,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                                lineNumber: 63,
+                                lineNumber: 64,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -383,54 +385,52 @@ function PdfDisplayComponent() {
                                 children: "Next"
                             }, void 0, false, {
                                 fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                                lineNumber: 67,
+                                lineNumber: 68,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                        lineNumber: 61,
+                        lineNumber: 62,
                         columnNumber: 13
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {}, void 0, false)
                 ]
             }, void 0, true, {
                 fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                lineNumber: 49,
+                lineNumber: 50,
                 columnNumber: 9
             }, this),
             fileDeatils && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                 className: "pdf-display",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$react$2d$pdf$2f$dist$2f$Document$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Document$3e$__["Document"], {
+                    onItemClick: (e)=>{
+                        const { pageNumber } = e;
+                        setCurrentPageNumber(pageNumber);
+                    },
                     file: fileDeatils.url,
                     renderMode: "canvas",
                     onLoadSuccess: documentSetter,
-                    children: displayType === "single" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$src$2f$app$2f$components$2f$PageComponent$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$src$2f$app$2f$components$2f$PageComponent$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         pageNumber: currentPageNumber
                     }, void 0, false, {
                         fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                        lineNumber: 79,
+                        lineNumber: 83,
                         columnNumber: 15
-                    }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$Projects$2f$pdf$2d$reader$2f$src$2f$app$2f$components$2f$MultiplePageComponents$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        pageNumber: numPages
-                    }, void 0, false, {
-                        fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                        lineNumber: 80,
-                        columnNumber: 17
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                    lineNumber: 76,
+                    lineNumber: 77,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-                lineNumber: 75,
+                lineNumber: 76,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/Desktop/Projects/pdf-reader/src/app/components/PdfDisplayComponent.jsx",
-        lineNumber: 40,
+        lineNumber: 41,
         columnNumber: 5
     }, this);
 }

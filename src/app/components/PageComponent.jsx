@@ -6,11 +6,12 @@ function PageComponent({ pageNumber, loadSuccessHandler, allPages = false }) {
         <Page
             className="each-page"
             loading="loading ..."
+            // onClick={(e) => console.log(e.target)}
             key={pageNumber}
             pageNumber={pageNumber}
-            renderAnnotationLayer={false}
+            renderAnnotationLayer={true}
             onLoadSuccess={allPages ? loadSuccessHandler : () => { }}
-            renderTextLayer={false}
+            renderTextLayer={true}
             width={pageWidth}
         />
     )

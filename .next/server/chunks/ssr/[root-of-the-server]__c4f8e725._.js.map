@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 11, "column": 0}, "map": {"version":3,"sources":["file:///home/xenon/Desktop/Projects/pdf-reader/src/app/page.js"],"sourcesContent":["import dynamic from \"next/dynamic\";\n\nconst PdfViewer = dynamic(() => import(\"./PdfDisplayComponent\"), {\n  ssr: false,\n  loading: () => <p>Loading pdf </p>,\n});\n\nexport default function MainPage() {\n  return (\n    <main>\n      <PdfViewer />\n    </main>\n  );\n}\n\n// https://www.nutrient.io/blog/how-to-build-a-reactjs-pdf-viewer-with-react-pdf/\n"],"names":[],"mappings":";;;;;AAAA;;;;AAEA,MAAM,YAAY,IAAA,kNAAO,EAAC;;;;;;IACxB,KAAK;IACL,SAAS,kBAAM,sRAAC;sBAAE;;;;;;;AAGL,SAAS;IACtB,qBACE,sRAAC;kBACC,cAAA,sRAAC;;;;;;;;;;AAGP,EAEA,iFAAiF","debugId":null}}]
+}

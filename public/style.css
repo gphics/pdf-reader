@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+/* file input component */
+.file-input-component {
+    width: 80vw;
+    max-width: 500px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    background-color: crimson;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    margin: 30vh auto;
+    align-self: center;
+
+}
+
+.file-input-component h4 {
+    color: white
+}
+
+.file-input-component button {
+    border: none;
+    padding: 5px 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    color: white;
+    border-radius: 2px;
+    background-color: seagreen;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+.active {
+    border: 5px solid seagreen;
+}
+
+/* pdf display */
+
+.pdf-display-component {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pdf-controls {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: seagreen;
+    color: white;
+    margin-bottom: 5px;
+    position: fixed;
+    width: 100vw;
+    height: max-content;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    padding: 5px 0px;
+}
+
+.pdf-title {
+    font-size: .8em;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+select {
+    border: none;
+    padding: 5px 15px;
+    font-size: .9em;
+    margin-bottom: 5px;
+}
+
+.btn-holder {
+    display: flex;
+    width: 70%;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.btn-holder button {
+    border: none;
+    padding: 5px 15px;
+    font-size: .9em;
+}
+
+.btn-holder input {
+    width: 80px;
+    padding: 5px 15px;
+    border: none;
+
+}
+
+.pdf-display{
+    position: relative;
+    top:105px;
+    background-color: seagreen;
+}
+
+
+.page-num-footer{
+    text-align: center;
+    width:100%;
+    color:white;
+}

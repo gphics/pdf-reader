@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/xenon/Desktop/Projects/pdf-reader/src/app/layout.js"],"sourcesContent":["\"use client\"\nimport \"../../public/style.css\"\n// export const metadata = {\n//   title: \"PDF Reader\",\n//   description: \"PDF reader created with nextjs\",\n// };\n\nexport default function RootLayout({ children }) {\n  return (\n    <html lang=\"en\">\n      <body>\n        {children}\n      </body>\n    </html>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAOe,SAAS,WAAW,EAAE,QAAQ,EAAE;IAC7C,qBACE,sRAAC;QAAK,MAAK;kBACT,cAAA,sRAAC;sBACE;;;;;;;;;;;AAIT","debugId":null}}]
+}
